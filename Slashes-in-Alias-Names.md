@@ -25,7 +25,7 @@ just kidding it's 420 🥬
 nil
 ```
 
-![rich hickey in a heart locket (animated)](rich-hickey-makesweet-n3dasb.gif)
+![rich hickey in a heart locket (animated)](https://github.com/user-attachments/assets/6262ebeb-c869-44e6-bb40-02cb0a4b149a)
 
 ## Long Answer I Spent Too Much Time On
 
@@ -151,3 +151,7 @@ nil
 user> (clj.str/blank? "/bin/zsh")
 false
 ```
+
+## Conclusion
+
+Zsh is good, slashes and dots for namespacing are good, Clojure(Script) and the 🗺️ Ｗｉｄｅ 🕸️ are good, use good things.
