@@ -118,7 +118,7 @@ alias du/so='_du_sort'
 
 **Indirection is always king**—POSIX functions can be imported into any shell, and aliases can be named whatever the shell allows.
 
-### Dot Notation for Deeper Hierarchies
+### Dot notation for hierarchies
 
 Zsh also allows dots in aliases, so if the alias hierarchy gets large, I may do something like this:
 
